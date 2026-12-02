@@ -2,6 +2,10 @@
 
 Built for **Aevum Builder Challenge #1** (Track: **Native AI Assistants**) on **QDay Aevum Testnet (Chain ID `44005`)**.
 
+- **Live Web App:** `https://torpedas.github.io/aevum-desk-ai/`
+- **Demo Video (< 2 min):** `https://youtu.be/LmyUMpccF5A`
+- **Public MIT Repo:** `https://github.com/Torpedas/aevum-desk-ai`
+
 ---
 
 ## Problem Statement
