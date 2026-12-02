@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+coverage/
+scripts/artifacts.json
+docs/*.webm
+docs/*.mp4
+docs/*.png
+!docs/aevum-*.png
